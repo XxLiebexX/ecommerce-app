@@ -1,0 +1,72 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:         #f7f5f2;
+  --surface:    #ffffff;
+  --card:       #ffffff;
+  --border:     #e8e3dc;
+  --border2:    #d4cec6;
+  --accent:     #7c9e8a;
+  --accent2:    #a8c4b0;
+  --accent-lt:  #eef4f0;
+  --warm:       #c9956b;
+  --warm-lt:    #fdf0e8;
+  --text:       #2c2825;
+  --text2:      #6b6560;
+  --muted:      #9c9590;
+  --danger:     #c0675a;
+  --danger-lt:  #fdf0ee;
+  --r:          16px;
+  --r-sm:       10px;
+  --r-xs:       6px;
+  --font-disp:  'Cormorant Garamond', serif;
+  --font-body:  'Jost', sans-serif;
+  --shadow:     0 2px 16px rgba(0,0,0,0.06);
+  --shadow-lg:  0 8px 40px rgba(0,0,0,0.10);
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font-weight: 300;
+}
+
+input, textarea, select {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 300;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px #7c9e8a18;
+}
+
+select option { background: var(--surface); }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}

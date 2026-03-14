@@ -1,0 +1,205 @@
+.profile-page { animation: fadeIn 0.4s ease both; }
+
+.page-header {
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.page-title {
+  font-family: var(--font-disp);
+  font-size: 36px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.profile-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 32px 28px;
+  text-align: center;
+  animation: fadeUp 0.4s ease both;
+}
+
+.avatar-wrap { margin-bottom: 20px; }
+
+.avatar {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: var(--accent-lt);
+  border: 2px solid var(--accent2);
+  color: var(--accent);
+  font-family: var(--font-disp);
+  font-size: 28px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.profile-name {
+  font-family: var(--font-disp);
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.profile-email { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+
+.profile-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.pstat { flex: 1; text-align: center; }
+
+.pstat-val {
+  font-family: var(--font-disp);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.pstat-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px; }
+
+.pstat-divider { width: 1px; height: 36px; background: var(--border2); }
+
+.profile-details { text-align: left; margin-bottom: 24px; }
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.detail-label { color: var(--muted); }
+.detail-val { color: var(--text); font-weight: 400; }
+
+.edit-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  border-radius: var(--r-sm);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.edit-btn:hover { background: var(--accent); color: white; }
+
+.edit-form { text-align: left; }
+
+.edit-title {
+  font-family: var(--font-disp);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.field { margin-bottom: 14px; }
+
+.field-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.edit-actions { display: flex; gap: 10px; margin-top: 20px; }
+
+.save-btn {
+  flex: 1;
+  padding: 11px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--r-sm);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.save-btn:hover { opacity: 0.9; }
+
+.cancel-btn {
+  flex: 1;
+  padding: 11px;
+  background: transparent;
+  border: 1px solid var(--border2);
+  color: var(--text2);
+  border-radius: var(--r-sm);
+  font-family: var(--font-body);
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.cancel-btn:hover { border-color: var(--danger); color: var(--danger); }
+
+.profile-right { display: flex; flex-direction: column; gap: 20px; }
+
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 24px;
+  animation: fadeUp 0.4s 0.1s ease both;
+}
+
+.info-card-title {
+  font-family: var(--font-disp);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text2);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.info-row:last-child { border-bottom: none; }
+.green { color: var(--accent); font-weight: 500; }
+
+@media (max-width: 768px) {
+  .profile-layout { grid-template-columns: 1fr; }
+}

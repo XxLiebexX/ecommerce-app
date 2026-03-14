@@ -1,0 +1,21 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.no-products {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--muted);
+}
+
+.no-icon { font-size: 48px; margin-bottom: 16px; opacity: 0.5; }
+
+.no-title {
+  font-family: var(--font-disp);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--text2);
+  margin-bottom: 6px;
+}
